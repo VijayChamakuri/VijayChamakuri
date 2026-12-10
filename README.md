@@ -43,8 +43,6 @@ Measured at every layer: benchmarks with confidence intervals, fault injection, 
 | **1,000,000** | fault-injected schedules replayed with 0 linearizability violations |
 | **13** | real bugs caught by simulation, fuzzing and chaos testing, each with a replayable seed |
 | **20 / 20** | agent workers killed mid-run and resumed with no lost or duplicated step |
-| **5.6x** | faster time to first token from prefix caching on a 7B model |
-| **9** | Rust crates published on [crates.io](https://crates.io/search?q=strata-raftlog) |
 
 ## How I work
 
@@ -57,8 +55,6 @@ Measured at every layer: benchmarks with confidence intervals, fault injection, 
 **A number counts only with its receipt.** Every result sits in a committed file with the exact command, git commit, hardware and settings that produced it, so anyone can rerun it and get the same answer.
 
 **I try to break my systems before anyone else can.** Property tests, fuzzing, fault injection, crash simulation and model checking all run before I call something done. Every bug they find keeps its seed so it can be replayed.
-
-**I develop for free and pay only to measure.** Everything runs end to end on a laptop with stand-in models and services. Paid APIs and GPUs come in only for the final numbers.
 
 **I protect what already works.** A regression gate compares every change with the last good result and fails the build if performance slips.
 
