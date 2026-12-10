@@ -18,6 +18,25 @@ I go through papers, release notes, talks and source code constantly, so there's
 
 **Production** · Postgres, Kubernetes, Terraform on AWS, Docker and gVisor, OpenTelemetry, Prometheus and Grafana
 
+## The stack I've built
+
+```mermaid
+flowchart TB
+    voice["Real-time voice<br/>streaming speech · turn-taking · interruptions"]
+    agents["Agent runtime<br/>tools · sandboxes · budgets · crash-safe resume"]
+    infer["Inference engine<br/>batching · paged KV cache · speculative decoding"]
+    gpu["GPU kernels<br/>Triton attention · CUDA graphs"]
+    store["Replicated storage<br/>Raft · linearizable reads · crash recovery"]
+    ops["Production<br/>Kubernetes · Terraform on AWS · OpenTelemetry"]
+    voice ~~~ agents ~~~ infer
+    infer ~~~ gpu
+    infer ~~~ store
+    gpu ~~~ ops
+    store ~~~ ops
+```
+
+Measured at every layer: benchmarks with confidence intervals, fault injection, simulation and a regression gate.
+
 ## Receipts
 
 | | |
