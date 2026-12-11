@@ -1,4 +1,4 @@
-**I treat my own workflow like a product. I keep trying new AI tools on it and hold on to the ones that make me faster.**
+**I build AI systems that have to prove they work. I don't ship the version that only works in the demo.**
 
 I go through papers, release notes, talks and source code constantly, so there's rarely a term in this field I haven't already dug into. Learning is the habit. Building is how I check that I really understood it, and the pieces below are where that shows.
 
